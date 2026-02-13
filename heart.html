@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Valentine’s Day</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: #8b0000; /* matte red */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .heart-container {
+            position: relative;
+            width: 280px;
+            height: 280px;
+            animation: beat 1s infinite;
+        }
+
+        .heart {
+            position: absolute;
+            width: 280px;
+            height: 280px;
+            background: #111111; /* matte black */
+            transform: rotate(-45deg);
+            top: 0;
+            left: 0;
+        }
+
+        .heart::before,
+        .heart::after {
+            content: "";
+            position: absolute;
+            width: 280px;
+            height: 280px;
+            background: #111111; /* matte black */
+            border-radius: 50%;
+        }
+
+        .heart::before {
+            top: -140px;
+            left: 0;
+        }
+
+        .heart::after {
+            left: 140px;
+            top: 0;
+        }
+
+        .text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+            width: 80%;
+        }
+
+        @keyframes beat {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.08);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="heart-container">
+    <div class="heart"></div>
+    <div class="text">
+        Happy Valentine’s Day<br>
+        my dear Luv 🤍
+    </div>
+</div>
+
+</body>
+</html>
